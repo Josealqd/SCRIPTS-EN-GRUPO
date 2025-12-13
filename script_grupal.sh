@@ -18,3 +18,4 @@ function Start-ProgressBar {
     }
 } 
 Start-ProgressBar -Title "Test timeout" -Timer 30
+#Despues de terminar el script, y correr el código, en el terminal se ve el timer de 1 a 30 segundos, con un "Test timeout" antes.
